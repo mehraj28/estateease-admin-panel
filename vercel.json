@@ -1,0 +1,6 @@
+{
+    "version": 2,
+    "name": "EDit-Portal",
+    "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+  }
+  
